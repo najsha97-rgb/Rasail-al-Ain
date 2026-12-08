@@ -1,0 +1,16 @@
+{
+  "id": "./",
+  "name": "Mujallad Rasā’il al-‘Ayn · مجلد رسائل العين (مواعظ للمسترشدين)",
+  "short_name": "Rasā’il al-‘Ayn",
+  "description": "Aplikasi Web Progresif (PWA) Dwibahasa Arab-Melayu bagi Mujallad Rasā’il al-‘Ayn (Mawā‘iẓ li al-Mustarsyidīn) himpunan 9 risalah karya Asy-Syeikh Muḥammad Aḥmad al-Rashid raḥimahullāh & Dr. ‘Ādil al-Syuwaikh.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#FCFBF7",
+  "theme_color": "#135D4B",
+  "lang": "ms",
+  "icons": [
+    { "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
