@@ -17476,6 +17476,826 @@ window.RASAIL_AIN_DATA = {
         }
       ],
       "explain": "Subtopik 9.1–9.3 (hlm. 477–518) menegaskan anggota wajib menjadi tentera fikrah dan akidah, serta perlunya *jamā‘ah rā’idah* yang menterjemahkan Manhaj Rabbani ke alam realiti."
+    },
+    {
+      "chapterGroup": "r1",
+      "subRef": "R1.1 & R1.4",
+      "type": "multi",
+      "q": "Pilih SEMUA gagasan utama tentang perlambangan «al-‘Ayn» dan peranan ilmu dalam *Risalah 1 (Naḥw al-Ma‘ālī)*:",
+      "options": [
+        "Lafaz «al-‘Ayn» dipilih berdasarkan prinsip tafa’ul (mengharap kebaikan) seperti yang disukai Rasulullah SAW",
+        "Ilmu berfungsi mengejutkan tuannya daripada kelekaan serta mengusirnya daripada sikap pasif",
+        "Kegusaran para pendakwah dalam bertanya menandakan ketiadaan kepekaan iman dalam saf",
+        "Para pendakwah Islam digelar *‘Uyūn al-A‘yān* kerana ketulusan diri dan semangat tinggi mengusahakan pengislahan"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explain": "R1 menegaskan tafa’ul *al-‘Ayn* (R1.1), kemuliaan *‘Uyūn al-A‘yān* (R1.2), dan peranan ilmu sebagai pemangkin revolusi kesedaran (R1.6), manakala kegusaran bertanya dianggap bukti kepekaan iman (R1.5)."
+    },
+    {
+      "chapterGroup": "r1",
+      "subRef": "R1.3, R1.7 & R1.8",
+      "type": "multi",
+      "q": "Antara berikut, manakah sikap terpuji yang dibina melalui *Madhhab al-Iḥtiyāṭ* dan pengorbanan dakwah dalam Risalah 1?",
+      "options": [
+        "Kewaspadaan dan langkah cermat (*Madhhab al-Iḥtiyāṭ*) hasil keinsafan generasi awal terhadap tragedi umat",
+        "Penyerahan diri (*al-tafwīḍ*) yang membuahkan ketenangan dalaman sekaligus wibawa penampilan zahir",
+        "Amal pengislah yang tulus disamakan dengan lilin yang membakar dirinya demi menerangi orang lain",
+        "Meninggalkan kesabaran demi meraih pujian serta habuan material segera"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explain": "R1 menggariskan kewaspadaan tarbawi (R1.3), kesan *al-tafwīḍ* dalam *al-Indifā‘ al-Wāthiq* (R1.7), dan perlambangan lilin pengislah dalam *al-Dumū‘ al-Bāsimah* (R1.8)."
+    },
+    {
+      "chapterGroup": "r1",
+      "subRef": "R1.1 & R1.6",
+      "type": "fill",
+      "q": "Lengkapkan prinsip Risalah 1 dengan memilih ungkapan yang paling tepat:",
+      "template": "Nama «*al-‘Ayn*» dizahirkan atas dasar {0} (mengharap petanda baik) yang disukai Nabi SAW, manakala {1} membangkitkan da‘i daripada kelekaan serta memberontak menentang bisikan pemaling jalanan.",
+      "blanks": [
+        {
+          "options": [
+            "taqlīd",
+            "istiqrā’",
+            "tafa’ul"
+          ],
+          "answer": 2
+        },
+        {
+          "options": [
+            "ilmu",
+            "kekayaan",
+            "pengasingan"
+          ],
+          "answer": 0
+        }
+      ],
+      "explain": "R1.1 menerangkan dasar *al-fa’l al-ḥasan* (*tafa’ul*), dan R1.6 menegaskan ilmu mengusir kelekaan serta bisikan pemaling."
+    },
+    {
+      "chapterGroup": "r1",
+      "subRef": "R1.4 & R1.7",
+      "type": "fill",
+      "q": "Pilih istilah tepat bagi melengkapkan kupasan akhlak dan ketenangan jiwa dalam Risalah 1:",
+      "template": "Penulis menyeru ke arah keluhuran budi (*al-dhawq*) dalam seruan {0}, dan menegaskan bahawa sikap penyerahan diri kepada Allah atau {1} mengurniakan ketenangan dalaman sekaligus wibawa di mata masyarakat.",
+      "blanks": [
+        {
+          "options": [
+            "Taqwīm al-Dhāt",
+            "Da‘wah li al-Sumuww",
+            "Mīthāq al-Amn"
+          ],
+          "answer": 1
+        },
+        {
+          "options": [
+            "al-juzāf",
+            "al-istidrāj",
+            "al-tafwīḍ"
+          ],
+          "answer": 2
+        }
+      ],
+      "explain": "R1.4 bertajuk *Da‘wah li al-Sumuww*, manakala *al-tafwīḍ* dalam R1.7 menganugerahkan ketenangan batin dan wibawa."
+    },
+    {
+      "chapterGroup": "r2",
+      "subRef": "R2.1 & R2.3",
+      "type": "multi",
+      "q": "Pilih SEMUA ciri asas konsep *Rabbāniyyat al-Ta‘līm* sebagaimana dihuraikan dalam Risalah 2:",
+      "options": [
+        "Proses pengajaran dan tarbiah dakwah mesti dijalankan dengan penuh hikmah serta pendekatan bertahap (*al-tadarruj*)",
+        "Mendahulukan cabang hukum mukalaf terperinci (*al-juz’iyyāt*) berbanding prinsip umum (*al-kulliyyāt*) tanpa keutamaan",
+        "Menghindari kerosakan pemikiran yang timbul akibat keterbatasan pemahaman dalam pembelajaran agama",
+        "Mengimbangi aliran pentahapan tarbawi secara teliti dengan neraca keutamaan syariat"
+      ],
+      "answers": [
+        0,
+        2,
+        3
+      ],
+      "explain": "R2 menekankan pengajaran berhikmah dan pentahapan *al-tadarruj* (R2.1) demi mengelakkan kerosakan keterbatasan pemahaman (R2.2) serta menyusun kerangka *al-juz’iyyāt* dan *al-kulliyyāt* secara seimbang (R2.3)."
+    },
+    {
+      "chapterGroup": "r2",
+      "subRef": "R2.2 & R2.4",
+      "type": "multi",
+      "q": "Manakah justifikasi serta pertimbangan penting dalam *al-Ma‘āyīr al-Nisbiyyah* bagi Pendidikan Rabbani?",
+      "options": [
+        "Menyesuaikan kadar sukatan ilmu dengan tahap kematangan dan kesiapsiagaan jiwa pelajar",
+        "Menilai keutamaan dakwah berpandukan garis fiqh dan maqasid pendidikan yang sistematik",
+        "Memaksakan semua masalah khilafiah rumit kepada pemula tanpa pertimbangan tahap akal",
+        "Memelihara kesatuan tujuan tarbiah antara murabbi dengan generasi terdidik di lapangan"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explain": "Kriteria relatif (R2.4) memadankan pendekatan berperingkat dengan kapasiti penerima serta tujuan pendidikan rabbani yang bersepadu."
+    },
+    {
+      "chapterGroup": "r2",
+      "subRef": "R2.1 & R2.3",
+      "type": "fill",
+      "q": "Lengkapkan takrif dan ufuk Pendidikan Rabbani dalam Risalah 2:",
+      "template": "Konsep *rabbāniyyat al-ta‘līm* menuntut pelaksanaan pengajaran secara berhikmah dan berperingkat atau {0}, serta menyedari perbahasan kitab fiqh tentang {1} sebelum memasuki kerangka prinsip umum (*al-kulliyyāt*).",
+      "blanks": [
+        {
+          "options": [
+            "al-tadarruj",
+            "al-indifā‘",
+            "al-istifāḍah"
+          ],
+          "answer": 0
+        },
+        {
+          "options": [
+            "al-marjūḥāt",
+            "al-juz’iyyāt",
+            "al-asinnah"
+          ],
+          "answer": 1
+        }
+      ],
+      "explain": "R2.1 menekankan *al-tadarruj* (pentahapan), manakala R2.3 mengupas isu *al-Juz’iyyāt Qabla al-Kulliyyāt*."
+    },
+    {
+      "chapterGroup": "r2",
+      "subRef": "R2.2 & R2.4",
+      "type": "fill",
+      "q": "Pilih istilah tepat mengenai justifikasi dan kriteria pendidikan dalam Risalah 2:",
+      "template": "Antara matlamat justifikasi ({0}) pendidikan rabbani ialah menjaga pendakwah daripada tergelincir ke dalam kerosakan akibat keterbatasan pemahaman, dengan dipandu oleh neraca {1} dalam pendidikan dakwah sistematik.",
+      "blanks": [
+        {
+          "options": [
+            "malāḥiq",
+            "syi‘ārāt",
+            "mubarrirāt"
+          ],
+          "answer": 2
+        },
+        {
+          "options": [
+            "al-ma‘āyīr al-nisbiyyah",
+            "syahādah al-istifāḍah",
+            "al-amān al-da‘awī"
+          ],
+          "answer": 0
+        }
+      ],
+      "explain": "R2.2 menghimpunkan *Mubarrirāt Rabbāniyyat al-Ta‘līm* dan R2.4 membincangkan *al-Ma‘āyīr al-Nisbiyyah*."
+    },
+    {
+      "chapterGroup": "r3",
+      "subRef": "R3.3 & R3.4",
+      "type": "multi",
+      "q": "Pilih SEMUA sumber dan akar sejarah ilmu penilaian (*al-Taqwīm al-Da‘wī*) dalam Risalah 3:",
+      "options": [
+        "Ilmu penilaian dakwah merupakan ilmu Islam asli yang bermula sebagai cabang ilmu hadis Nabawi",
+        "Pengenalan perwatakan individu dapat diraih melalui reputasi meluas (*syahādah al-istifāḍah*), ujian percubaan, dan *al-jarḥ wa al-ta‘dīl*",
+        "Disiplin *al-taqwīm* diimport sepenuhnya daripada psikologi sekular tanpa asas dalam tradisi ilmu Islam",
+        "Jemaah memerlukan penilaian teliti bagi menyerahkan bidang kuasa (*wilāyah*) kepada individu yang layak"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explain": "Risalah 3 menjejaki akar *al-taqwīm* dalam ilmu hadis (*al-jarḥ wa al-ta‘dīl*, R3.3), tiga sumber penilaian (R3.4), dan keperluannya dalam pengagihan *wilāyah* (R3.2)."
+    },
+    {
+      "chapterGroup": "r3",
+      "subRef": "R3.5, R3.6 & R3.7",
+      "type": "multi",
+      "q": "Antara berikut, manakah adab syarak dan disiplin keadilan ketika menjalankan *al-jarḥ wa al-ta‘dīl* terhadap sesama da‘i?",
+      "options": [
+        "Tidak mempastikan syurga atau neraka mahupun menghukum keimanan batin seseorang yang hanya diketahui Allah",
+        "Menggunakan ungkapan yang jelas lagi tegas maknanya agar tidak menimbulkan salah tafsir dan perselisihan akal",
+        "Menganggap setiap da‘i bersalah terlebih dahulu selagi tiada pembelaan rasmi bertulis",
+        "Menerima *al-ta‘dīl* dan pengesahan secara umum atas dasar hukum asal kaum mukminin bersifat *thiqah*"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explain": "Fasal 4, 8, dan 9 dalam Risalah 3 menetapkan batas syarak pujian/celaan (R3.5), kejelasan ungkapan (R3.6), serta mendahulukan sangka baik *thiqah* dalam *al-ta‘dīl* (R3.7)."
+    },
+    {
+      "chapterGroup": "r3",
+      "subRef": "R3.4 & R3.7",
+      "type": "fill",
+      "q": "Lengkapkan kaedah pengenalan individu dan neraca keadilan dalam Risalah 3:",
+      "template": "Antara tiga sumber penilaian manusia ialah reputasi yang tersebar luas atau {0}, serta disiplin hadis {1} yang mendahulukan hukum asal kebolehpercayaan (*thiqah*).",
+      "blanks": [
+        {
+          "options": [
+            "da‘wah li al-sumuww",
+            "syahādah al-istifāḍah",
+            "khalwah al-nafs"
+          ],
+          "answer": 1
+        },
+        {
+          "options": [
+            "al-tadarruj wa al-tafwīḍ",
+            "al-istinbāṭ wa al-qiyās",
+            "al-jarḥ wa al-ta‘dīl"
+          ],
+          "answer": 2
+        }
+      ],
+      "explain": "R3.4 merincikan *syahādah al-istifāḍah*, manakala R3.7 mengemukakan kaedah *al-jarḥ wa al-ta‘dīl*."
+    },
+    {
+      "chapterGroup": "r3",
+      "subRef": "R3.2 & R3.5",
+      "type": "fill",
+      "q": "Pilih istilah tepat bagi tujuan dan sempadan bahaya dalam penilaian dakwah:",
+      "template": "Penyerahan bidang kuasa atau {0} dalam jemaah menuntut penilaian individu yang adil, sambil menjauhi {1} (*al-munzalaq al-khaṭar*) berupa memuji atau mencela melampaui batas syarak.",
+      "blanks": [
+        {
+          "options": [
+            "wilāyah",
+            "fitnah",
+            "‘uzlah"
+          ],
+          "answer": 0
+        },
+        {
+          "options": [
+            "ujian psikometrik",
+            "lurah gelincir berbahaya",
+            "peperangan terbuka"
+          ],
+          "answer": 1
+        }
+      ],
+      "explain": "R3.2 menegaskan kaitan penilaian dengan penyerahan *wilāyah*, manakala R3.5 mengingatkan tentang bahaya *al-Munzalaq al-Khaṭar*."
+    },
+    {
+      "chapterGroup": "r4",
+      "subRef": "R4.1, R4.2 & R4.3",
+      "type": "multi",
+      "q": "Pilih SEMUA faktor dan sarana pembinaan kader dalam *Risalah 4 (Ma‘an Nataṭawwar)*:",
+      "options": [
+        "Menyambut perluasan bilangan pemuda yang menyertai dakwah menerusi rantaian pembangunan ilmu dan kepimpinan",
+        "Keyakinan bahawa pejuang setia terhadap nilai tarbiah generasi terdahulu menolak rasa putus asa dalam pembaharuan",
+        "Memanfaatkan tontonan berkumpulan pita dokumentari sejarah perjuangan dan filem riwayat bernilai tarbawi",
+        "Menghentikan bacaan buku-buku ilmiah sepanjang tempoh dua tahun program pembangunan"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explain": "R4 menggerakkan peluasan dakwah dengan kesetiaan nilai asal (R4.1–R4.2), sarana dokumentari sejarah (R4.3), dan lampiran buku serta kuliah dua tahun (R4.7–R4.8)."
+    },
+    {
+      "chapterGroup": "r4",
+      "subRef": "R4.4, R4.7 & R4.8",
+      "type": "multi",
+      "q": "Manakah garis panduan penyempurnaan dan pelaksanaan lampiran dalam Risalah 4?",
+      "options": [
+        "Empat teras syarat kejayaan ialah penyempurnaan, pemudahan, penilaian, dan kesesuaian",
+        "Mencadangkan sesuatu buku bacaan bermakna menjamin kesempurnaan mutlak setiap patah perkataannya tanpa sebarang kritikan",
+        "Program kuliah pembangunan dua tahun disampaikan oleh da‘i senior berpengalaman atau pakar bidang khusus",
+        "Teks risalah dicadangkan dibaca dan disyarahkan kata demi kata kepada pelajar sekolah kepimpinan"
+      ],
+      "answers": [
+        0,
+        2,
+        3
+      ],
+      "explain": "Syarat kejayaan (R4.4), pembacaan bersyarah (R4.5), dan kuliah oleh da‘i berpengalaman (R4.8) disyorkan; namun mencalonkan buku tidak bererti menjamin ketepatan 100% setiap barisnya (R4.7)."
+    },
+    {
+      "chapterGroup": "r4",
+      "subRef": "R4.4 & R4.6",
+      "type": "fill",
+      "q": "Lengkapkan kerangka operasi pembangunan kader dalam Risalah 4:",
+      "template": "Rantaian pembangunan dalam *Ma‘an Nataṭawwar* berdiri di atas empat syarat kejayaan iaitu penyempurnaan, pemudahan, {0}, dan kesesuaian, serta disokong dua {1} amali bagi senarai buku dan kuliah dua tahun.",
+      "blanks": [
+        {
+          "options": [
+            "pengasingan",
+            "pertengkaran",
+            "penilaian"
+          ],
+          "answer": 2
+        },
+        {
+          "options": [
+            "lampiran (*malāḥiq*)",
+            "fatwa (*fatāwā*)",
+            "syair (*asy‘ār*)"
+          ],
+          "answer": 0
+        }
+      ],
+      "explain": "R4.4 menggariskan empat syarat kejayaan dan R4.6 memperkenalkan dua *Malāḥiq* (al-Mulḥaq al-Awwal & al-Thānī)."
+    },
+    {
+      "chapterGroup": "r4",
+      "subRef": "R4.7 & R4.8",
+      "type": "fill",
+      "q": "Pilih pernyataan tepat berkaitan dua lampiran *Ma‘an Nataṭawwar*:",
+      "template": "Dalam {0}, penulis menegaskan pencalonan buku hanya merujuk karya yang dominan kebenarannya, manakala {1} membentangkan cadangan penyampaian kuliah selama tempoh dua tahun oleh da‘i senior atau pakar.",
+      "blanks": [
+        {
+          "options": [
+            "Piagam Keselamatan",
+            "Lampiran Pertama",
+            "Laporan Medan"
+          ],
+          "answer": 1
+        },
+        {
+          "options": [
+            "Mukadimah Inṣāf",
+            "Tahdhīb al-Lughah",
+            "Lampiran Kedua"
+          ],
+          "answer": 2
+        }
+      ],
+      "explain": "R4.7 ialah *al-Mulḥaq al-Awwal* (senarai buku) dan R4.8 ialah *al-Mulḥaq al-Thānī* (kuliah dua tahun)."
+    },
+    {
+      "chapterGroup": "r5",
+      "subRef": "R5.1 & R5.3",
+      "type": "multi",
+      "q": "Pilih SEMUA watak dan amal proaktif (*al-Ījābiyyah*) seorang da‘i dalam Risalah 5:",
+      "options": [
+        "Berpegangan besi waja, apabila berkata dia berbuat, dan apabila berniat dia mara melaksanakannya dengan izin Allah",
+        "Menggerakkan ziarah sosial yang melahirkan sahabat baharu serta menyuruh kepada kebaikan",
+        "Menghubungkan dermawan dan tokoh alim yang dapat memperkukuh gerak kerja dakwah",
+        "Mengelakkan ziarah kemasyarakatan supaya tidak bercampur dengan pedagang atau pemimpin tempatan"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explain": "R5.1 menggambarkan ketegasan bertekad besi waja, manakala R5.3 menganjurkan ziarah sosial yang merangkul sahabat, dermawan, dan ulama."
+    },
+    {
+      "chapterGroup": "r5",
+      "subRef": "R5.2 & R5.4",
+      "type": "multi",
+      "q": "Antara berikut, manakah falsafah amal dan pergantungan kepada Allah dalam *Kanzī ‘Ajzī* (Risalah 5)?",
+      "options": [
+        "Meskipun ramai pendakwah cenderung pasif, sentiasa ada barisan pejuang proaktif di sepanjang jalan dakwah",
+        "Kemenangan hakiki bergantung kepada Allah sehingga para da‘i mencurahkan seluruh tenaga usaha terlebih dahulu",
+        "Kesedaran terhadap kelemahan diri (*‘ajzī*) mendorong pergantungan total kepada pertolongan Allah sambil berusaha habis-habisan",
+        "Kelemahan diri menjadi alasan untuk mengurangkan daya juang dan berhenti berusaha"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explain": "R5.2 menonjolkan teladan pejuang sepanjang jalan dan R5.4 menegaskan *Kanzī ‘Ajzī* bererti memaksimumkan tenaga sambil berserah penuh kepada Allah."
+    },
+    {
+      "chapterGroup": "r5",
+      "subRef": "R5.1 & R5.4",
+      "type": "fill",
+      "q": "Lengkapkan slogan dan makna *al-Ījābiyyah* dalam Risalah 5:",
+      "template": "Da‘i yang positif-proaktif disifatkan berpegangan besi {0} yang bertindak apabila berazam, dan menghayati prinsip *{1}* yakni menyedari kelemahan diri menjadi khazanah kekuatan apabila disertai curahan seluruh tenaga usaha.",
+      "blanks": [
+        {
+          "options": [
+            "waja",
+            "kayu",
+            "kaca"
+          ],
+          "answer": 0
+        },
+        {
+          "options": [
+            "Taqwīm al-Dhāt",
+            "Kanzī ‘Ajzī",
+            "al-Jarḥ wa al-Ta‘dīl"
+          ],
+          "answer": 1
+        }
+      ],
+      "explain": "R5.1 menggambarkan keazaman besi waja dan R5.4 menghuraikan prinsip *Kanzī ‘Ajzī*."
+    },
+    {
+      "chapterGroup": "r5",
+      "subRef": "R5.2 & R5.3",
+      "type": "fill",
+      "q": "Pilih tindakan praktikal da‘i proaktif berdasarkan Risalah 5:",
+      "template": "Amal sosial seorang da‘i merangkumi {0} yang menautkan sahabat baharu dan membina hubungan dengan para {1} serta ulama bagi menyokong aktiviti kebajikan kaum mukminin.",
+      "blanks": [
+        {
+          "options": [
+            "perkelahian",
+            "sindiran",
+            "ziarah"
+          ],
+          "answer": 2
+        },
+        {
+          "options": [
+            "dermawan",
+            "penghasut",
+            "penonton"
+          ],
+          "answer": 0
+        }
+      ],
+      "explain": "R5.3 menggariskan peranan *ziyārāt* dalam mengukuhkan jaringan sosial termasuk pedagang dermawan dan tokoh alim."
+    },
+    {
+      "chapterGroup": "r6",
+      "subRef": "R6.1 & R6.2",
+      "type": "multi",
+      "q": "Pilih SEMUA pemerhatian realiti medan dalam *Risalah 6 (Taqrīr Maydānī)*:",
+      "options": [
+        "Da‘i mula memahami rencam kehidupan secara matang sepenuhnya apabila menjangkau usia empat puluh tahun",
+        "Allah mengagihkan akal, himmah, hati, dan akhlak secara berbeza-beza dalam kalangan pendakwah sebagaimana pembahagian rezeki",
+        "Ada golongan yang tetap memilih pandangan lemah (*al-marjūḥāt*) secara sedar dan tidak berasa gerun apabila tersilap",
+        "Setiap pendakwah berusia muda automatik bebas daripada segala keganjilan psikologi di lapangan"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explain": "R6.1 memaparkan kematangan usia 40 tahun dan kepelbagaian bakat kurniaan Allah, manakala R6.2 menegur kecenderungan melanggani pandangan lemah (*aswāq al-marjūḥāt*)."
+    },
+    {
+      "chapterGroup": "r6",
+      "subRef": "R6.3 & R6.4",
+      "type": "multi",
+      "q": "Manakah simptom kelemahan pemikiran serta sasaran pembinaan akhlak yang dikemukakan dalam Risalah 6?",
+      "options": [
+        "Sebahagian ikhwan berlegar pada matlamat kecil yang rendah nilainya dan cepat berasa puas apabila mencapainya",
+        "Ada pola pemikiran yang tidak berupaya mengeluarkan istinbat dan faedah bernas daripada teks serta realiti",
+        "Teguran akhlak dan adab tambahan bertujuan membentuk psikologi sejahtera serta mengawal disiplin pentadbiran tarbiah",
+        "Akhlak tambahan tidak diperlukan langsung apabila seseorang sudah menunaikan perkara wajib semata-mata"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explain": "R6.3 menegur sindrom berhenti di bawah tahap *istinbāṭ*, manakala R6.4 menegaskan nilai adab tambahan demi kesihatan psikologi dan disiplin tarbawi."
+    },
+    {
+      "chapterGroup": "r6",
+      "subRef": "R6.1 & R6.2",
+      "type": "fill",
+      "q": "Lengkapkan dapatan *Laporan Medan* dalam Risalah 6:",
+      "template": "Seorang da‘i mula memahami hakikat kehidupan secara mendalam apabila menjangkau usia {0} tahun, sambil berwaspada agar tidak melanggani pasar pandangan lemah atau {1} tanpa rasa bersalah.",
+      "blanks": [
+        {
+          "options": [
+            "dua puluh",
+            "empat puluh",
+            "enam belas"
+          ],
+          "answer": 1
+        },
+        {
+          "options": [
+            "al-kulliyyāt",
+            "al-mu‘allaqāt",
+            "al-marjūḥāt"
+          ],
+          "answer": 2
+        }
+      ],
+      "explain": "R6.1 memulakan kupasan dengan kematangan usia 40 tahun dan R6.2 membongkar isu *Li-Aswāq al-Marjūḥāt Zabā’inuhā*."
+    },
+    {
+      "chapterGroup": "r6",
+      "subRef": "R6.3 & R6.4",
+      "type": "fill",
+      "q": "Pilih istilah yang tepat bagi pola pemikiran dan pembentukan da‘i dalam Risalah 6:",
+      "template": "Sebahagian individu berhenti pada sasaran kecil kerana tidak mampu menembusi tahap penggalian faedah ilmiah atau {0}, justeru penulis menggariskan disiplin {1} dan cita rasa budi bagi membentuk psikologi da‘i yang sejahtera.",
+      "blanks": [
+        {
+          "options": [
+            "al-istinbāṭ",
+            "al-istidrāj",
+            "al-tafwīḍ"
+          ],
+          "answer": 0
+        },
+        {
+          "options": [
+            "al-jarḥ wa al-ta‘dīl",
+            "al-fikr wa al-akhlāq",
+            "al-asinnah"
+          ],
+          "answer": 1
+        }
+      ],
+      "explain": "R6.3 mengkritik *Anmāṭ Dūna Mustawā al-Istinbāṭ* dan R6.4 memuncakkan rumusan pada *al-Fikr wa al-Akhlāq*."
+    },
+    {
+      "chapterGroup": "r7",
+      "subRef": "R7.1 & R7.2",
+      "type": "multi",
+      "q": "Pilih SEMUA huraian tepat tentang *Taqwīm al-Dhāt* (Muhasabah Diri) dan kaedah pujian diri dalam Risalah 7:",
+      "options": [
+        "Muhasabah diri ibarat sinar cahaya dari lubuk ruh untuk membedah rahsia dan bisikan hati secara jujur",
+        "Penelitian induktif (*istiqrā’*) terhadap nas syarak menunjukkan harus memuji diri ketika wujud maslahat dan keperluan",
+        "Memuji diri dibolehkan secara mutlak pada setiap waktu demi membina kemegahan peribadi",
+        "Para pendakwah perlu memahami syarat dan suasana yang membezakan keperluan daripada sifat ujub"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explain": "R7.1 membentangkan roh muhasabah diri, manakala R7.2 melalui *istiqrā’* membataskan keharusan menyebut kebaikan diri hanya pada keadaan maslahat dengan kawalan niat."
+    },
+    {
+      "chapterGroup": "r7",
+      "subRef": "R7.3 & R7.4",
+      "type": "multi",
+      "q": "Antara berikut, manakah benteng daripada *istidrāj* pujian serta penapis niat dalam Risalah 7?",
+      "options": [
+        "Orang yang dipuji (*al-mamdūḥ*) perlu berhati-hati agar pujian manusia tidak menjerumuskannya ke dalam *istidrāj* kesombongan",
+        "Niat yang ikhlas dan firasat yang tajam menapis cakap-cakap bualan (*al-juzāf*) daripada hakikat sebenar",
+        "Seluruh persoalan menilai dan memuji diri berpaksikan kaedah agung *«Sesungguhnya setiap amalan itu bergantung pada niat»*",
+        "Pujian orang ramai sudah cukup membuktikan kedudukan ikhlas seseorang tanpa perlu firasat dan muhasabah"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explain": "R7.3 mengajar kewaspadaan *al-mamdūḥ* daripada *istidrāj*, dan R7.4 menyimpulkan tapisan *al-niyyah wa al-firāsah* di atas hadis keagungan niat."
+    },
+    {
+      "chapterGroup": "r7",
+      "subRef": "R7.2 & R7.3",
+      "type": "fill",
+      "q": "Lengkapkan kaedah pengawalan diri apabila dipuji dalam Risalah 7:",
+      "template": "Menerusi kaedah penelitian induktif ({0}) terhadap nas terdahulu, keharusan menyebut kelebihan diri terikat pada maslahat, manakala orang yang dipuji (*al-mamdūḥ*) mesti sentiasa berwaspada agar terlindung daripada tipu daya {1}.",
+      "blanks": [
+        {
+          "options": [
+            "tadarruj",
+            "tafa’ul",
+            "istiqrā’"
+          ],
+          "answer": 2
+        },
+        {
+          "options": [
+            "al-istidrāj",
+            "al-istifāḍah",
+            "al-samāḥah"
+          ],
+          "answer": 0
+        }
+      ],
+      "explain": "R7.2 menggunakan *istiqrā’* nas, dan R7.3 bertajuk *Iḥtirāz Yaqīka al-Istidrāj*."
+    },
+    {
+      "chapterGroup": "r7",
+      "subRef": "R7.1 & R7.4",
+      "type": "fill",
+      "q": "Pilih gabungan istilah tepat daripada kesimpulan *Taqwīm al-Dhāt*:",
+      "template": "Proses {0} menembusi bisikan tersembunyi untuk menyaring rahsia jiwa, dan kesimpulan adabnya mengembalikan segala bualan kosong (*al-juzāf*) kepada saringan {1} di atas neraca niat.",
+      "blanks": [
+        {
+          "options": [
+            "ruqūb al-asinnah",
+            "taqwīm al-dhāt",
+            "mu‘allaqah"
+          ],
+          "answer": 1
+        },
+        {
+          "options": [
+            "pujian dan jawatan",
+            "kemarahan dan debat",
+            "niat dan firasat"
+          ],
+          "answer": 2
+        }
+      ],
+      "explain": "R7.1 memperkenalkan hakikat *Taqwīm al-Dhāt* dan R7.4 menutupnya dengan *al-Niyyah wa al-Firāsah Tugharbilān al-Juzāf*."
+    },
+    {
+      "chapterGroup": "r8",
+      "subRef": "R8.1 & R8.3",
+      "type": "single",
+      "q": "Apakah dua perkara asas dalam khutbah al-Mursyid ‘Umar al-Tilmisānī raḥimahullāh yang dipetik untuk memahami urusan dakwah pada R8.3?",
+      "options": [
+        "Melihat kebenaran sebagai kebenaran dan dikurniakan rezeki oleh Allah untuk mengikutinya (berpandukan doa Nabi SAW)",
+        "Mengumpulkan fail kesilapan saudara sendiri dan menyebarkannya di khalayak umum",
+        "Menuntut pemimpin jemaah bergerak bagaikan mesin mekanikal yang dikawal dengan butang",
+        "Mengasingkan nas ketaatan daripada hubungan antara amir dengan tentera dakwah (*jundiyyah*)"
+      ],
+      "answer": 0,
+      "explain": "Subtopik R8.3 merakamkan khutbah al-Ustādh ‘Umar al-Tilmisānī yang memetik doa Nabawi memohon diperlihatkan kebenaran sebagai kebenaran dan kekuatan mengikutinya."
+    },
+    {
+      "chapterGroup": "r8",
+      "subRef": "R8.6 & R8.11",
+      "type": "single",
+      "q": "Apakah kecacatan sikap yang dikritik oleh al-Rashid melalui gelaran «Menunggang Mata Lembing» (*Rukūb al-Asinnah*) dan «pemimpin seperti mesin»?",
+      "options": [
+        "Sikap mengumpul fail tebal kesalahan rakan tanpa takwilan baik serta kehendak mengawal amir laksana mesin mekanikal",
+        "Kesungguhan melatih kader cerdas dengan pemikiran merdeka, induksi, dan qiyas yang teratur",
+        "Usaha mengisytiharkan Piagam Keselamatan Dakwah demi memelihara ukhuwah dan hak amal Islami",
+        "Amalan memperbanyakkan doa istighfar sebelum memasuki perbincangan pentadbiran jemaah"
+      ],
+      "answer": 0,
+      "explain": "R8.6 menyanggah cubaan menjadikan pimpinan mesin berbutang yang mematikan daya cipta, manakala R8.11 mengecam tabiat menghitung fail kesalahan sahabat (*Rukūb al-Asinnah*)."
+    },
+    {
+      "chapterGroup": "r8",
+      "subRef": "R8.2, R8.4 & R8.12",
+      "type": "multi",
+      "q": "Pilih SEMUA asas pemikiran merdeka dan *Piagam Keselamatan Dakwah* dalam *Risalah 8 (Faḍā’iḥ al-Fitan)*:",
+      "options": [
+        "Sesiapa yang tidak mampu membetulkan kesalahan dirinya sendiri tidak wajar tampil sebagai pengawas ke atas orang lain",
+        "Melatih kader cerdas akal dengan pemikiran merdeka, qiyas, induksi (*istiqrā’*), dan analisis sebab (*ta‘līl*)",
+        "*Mīthāq al-Amn al-Da‘awī* dirangka untuk memelihara perlembagaan hak-hak amal Islami dan membendung pertengkaran yang melumpuhkan",
+        "Menghalang sama sekali kelahiran para perintis (*ruwwād*) daripada menggunakan kaedah logik dan analisis"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explain": "R8.2 menekankan pembetulan diri sebelum mengawasi orang lain, R8.4 menggariskan *Uṣūl Iṣṭinā‘ al-Ruwwād*, dan R8.12 menyeru *Mīthāq al-Amn al-Da‘awī*."
+    },
+    {
+      "chapterGroup": "r8",
+      "subRef": "R8.8, R8.10 & R8.13",
+      "type": "multi",
+      "q": "Antara berikut, manakah punca krisis dalaman serta hujah syarak yang dijelaskan dalam Risalah 8?",
+      "options": [
+        "Jemaah Islam diasaskan di atas kaedah kesetiaan (*al-walā’*) kepada kepimpinan yang menyatukan urusan perjuangan",
+        "Perselisihan dan «kezaliman sesama saudara» mendedahkan keutamaan penyucian jiwa (*tazkiyat al-nufūs*) daripada hawa nafsu",
+        "Sebahagian pelaku fitnah menyangka nas ketaatan kepada pemimpin tidak terpakai ke atas hubungan amir dan *jundiyyah* dakwah",
+        "Ketaatan syarak kepada pemimpin hanya diwajibkan apabila tiada sebarang kesilapan ijtihad berlaku"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explain": "R8.8 menegaskan paksi *al-walā’*, R8.10 menyeru *tazkiyat al-nufūs*, dan R8.13 membetulkan kekeliruan pemisahan nas ketaatan daripada saf dakwah."
+    },
+    {
+      "chapterGroup": "r8",
+      "subRef": "R8.6 & R8.12",
+      "type": "fill",
+      "q": "Lengkapkan amaran dan penyelesaian fitnah dalam Risalah 8 (*al-Mu‘allaqah al-Ḥādiyah ‘Asyar*):",
+      "template": "Penyerahan daya cipta menuntut kebebasan agar pemimpin tidak diperlakukan sebagai mesin mekanikal berbutang ({0}), sementara pertengkaran yang melumpuhkan saf diubati melalui perisytiharan {1} (*Mīthāq al-Amn al-Da‘awī*).",
+      "blanks": [
+        {
+          "options": [
+            "al-ibdā‘ yaḥtāj al-ḥurriyyah",
+            "al-taraffu‘ ‘an al-duyūn",
+            "aswāq al-marjūḥāt"
+          ],
+          "answer": 0
+        },
+        {
+          "options": [
+            "Undang-Undang Prestasi",
+            "Piagam Keselamatan Dakwah",
+            "Senarai Lampiran Dua Tahun"
+          ],
+          "answer": 1
+        }
+      ],
+      "explain": "R8.6 membincangkan *al-Ibdā‘ Yaḥtāj al-Ḥurriyyah* dan R8.12 mengisytiharkan *Mīthāq al-Amn al-Da‘awī*."
+    },
+    {
+      "chapterGroup": "r8",
+      "subRef": "R8.10 & R8.11",
+      "type": "fill",
+      "q": "Pilih istilah yang tepat bagi penyakit jiwa dalam fitnah menurut Risalah 8:",
+      "template": "Kisah perselisihan menuntut penyucian jiwa ({0}) kerana hawa nafsu telah menguasai pentasnya, serta menolak tabiat memegang fail tebal kesalahan rakan yang digelar penulis sebagai {1}.",
+      "blanks": [
+        {
+          "options": [
+            "tahdhīb al-lughah",
+            "rabbāniyyat al-ta‘līm",
+            "tazkiyat al-nufūs"
+          ],
+          "answer": 2
+        },
+        {
+          "options": [
+            "Rukūb al-Asinnah",
+            "Kanzī ‘Ajzī",
+            "al-Dumū‘ al-Bāsimah"
+          ],
+          "answer": 0
+        }
+      ],
+      "explain": "R8.10 menyeru *tazkiyat al-nufūs* dan R8.11 menyifatkan pengumpul fail kesalahan sahabat sebagai *Rukūb al-Asinnah*."
+    },
+    {
+      "chapterGroup": "r9",
+      "subRef": "R9.1 & R9.2",
+      "type": "multi",
+      "q": "Pilih SEMUA sifat kesatria *Fāris Lā Yatarajjal* dan kedudukan ikhlas dalam Risalah 9:",
+      "options": [
+        "Seorang da‘i kesatria yang tidak pernah beristirehat dan tidak turun dari pelana kudanya di medan dakwah",
+        "Sentiasa menggenggam tali kekang kudanya dan tangkas merentasi cabaran perjuangan tanpa berundur pasif",
+        "Ikhlas merupakan akar tunjang keimanan (*jadhr al-īmān*) dan teras kesedaran sebagai sebaik-baik umat (*khaira ummah*)",
+        "Menganggap tanggungjawab perintis hanya terbatas pada tempoh usia muda sahaja sebelum bersara sepenuhnya"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explain": "R9.1 memaparkan peribadi *fāris lā yatarajjal* yang menggenggam kekang kuda tanpa berhenti, manakala R9.2 menonjolkan keikhlasan sebagai tunjang keimanan."
+    },
+    {
+      "chapterGroup": "r9",
+      "subRef": "R9.2 & R9.3",
+      "type": "multi",
+      "q": "Manakah keperluan dan asas syarak kepimpinan perintis (*Mustalzamāt al-Riyādah*) berdasarkan Risalah 9?",
+      "options": [
+        "Menjadi pemimpin yang memberi petunjuk dengan perintah Allah serta menerima wahyu dorongan mengerjakan kebajikan (al-Anbiyā’: 73)",
+        "Kesedaran tentang misi umat Islam sebagai sebaik-baik umat yang dilahirkan untuk menyantuni seluruh manusia",
+        "Keteguhan membela golongan tertindas di muka bumi agar diangkat menjadi pewaris dan pemuka kebenaran (al-Qaṣaṣ)",
+        "Mendahului masyarakat dengan mengejar kedudukan dunia tanpa asas ikhlas dan hikmah wahyu"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explain": "R9.2–R9.3 memadukan tanggungjawab *khaira ummah*, akar ikhlas, dan dua nas al-Quran agung (Surah al-Anbiyā’: 73 dan Surah al-Qaṣaṣ) tentang kepimpinan perintis."
+    },
+    {
+      "chapterGroup": "r9",
+      "subRef": "R9.1 & R9.2",
+      "type": "fill",
+      "q": "Lengkapkan sifat kesatria dan tunjang rohani da‘i dalam Risalah 9:",
+      "template": "Dakwah memerlukan seorang da‘i yang digelar {0}, yakni kesatria yang sentiasa menggenggam tali kekang tanpa turun dari pelana, berteraskan {1} sebagai akar tunjang keimanan.",
+      "blanks": [
+        {
+          "options": [
+            "‘Uyūn al-A‘yān",
+            "Fāris Lā Yatarajjal",
+            "Mīthāq al-Amn"
+          ],
+          "answer": 1
+        },
+        {
+          "options": [
+            "kecelaan (*al-jarḥ*)",
+            "kelambatan (*al-futūr*)",
+            "keikhlasan (*al-ikhlāṣ*)"
+          ],
+          "answer": 2
+        }
+      ],
+      "explain": "R9.1 mengangkat gelaran *Fāris Lā Yatarajjal* dan R9.2 menegaskan *al-Ikhlāṣ Jadhr al-Īmān*."
+    },
+    {
+      "chapterGroup": "r9",
+      "subRef": "R9.3",
+      "type": "fill",
+      "q": "Pilih nas al-Quran dan tema kepimpinan perintis dalam Risalah 9:",
+      "template": "Dalam tajuk {0} (*Mustalzamāt al-Riyādah*), al-Quran dalam Surah al-Anbiyā’ ayat {1} menjelaskan bahawa para imam perintis membimbing umat berpandukan perintah Allah serta sentiasa terdorong mengerjakan kebajikan.",
+      "blanks": [
+        {
+          "options": [
+            "Keperluan dan Syarat Kepimpinan Perintis",
+            "Pasaran Pandangan Lemah",
+            "Menunggang Mata Lembing"
+          ],
+          "answer": 0
+        },
+        {
+          "options": [
+            "91",
+            "73",
+            "120"
+          ],
+          "answer": 1
+        }
+      ],
+      "explain": "R9.3 membentangkan *Mustalzamāt al-Riyādah* dengan memetik Surah al-Anbiyā’ ayat 73."
     }
   ],
   "footnotes": [
