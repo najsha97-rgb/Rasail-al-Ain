@@ -1,4 +1,4 @@
-const CACHE_NAME = 'rasail-al-ain-v22';
+const CACHE_NAME = 'rasail-al-ain-v24';
 const CORE_ASSETS = [
   './',
   './index.html',
@@ -48,6 +48,7 @@ self.addEventListener('activate', (event) => {
 });
 
 self.addEventListener('fetch', (event) => {
+  if (event.request.headers.has('range') || /\.mp3(\?|$)/i.test(event.request.url)) return;
   if (event.request.method !== 'GET') return;
   const url = new URL(event.request.url);
   const isCoreTextAsset = url.origin === self.location.origin && (
