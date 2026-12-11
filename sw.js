@@ -1,4 +1,4 @@
-const CACHE_NAME = 'rasail-al-ain-v26-quiz5jenis';
+const CACHE_NAME = 'rasail-al-ain-v26-quiz5jenis-drawer';
 const CORE_ASSETS = [
   './',
   './index.html',
