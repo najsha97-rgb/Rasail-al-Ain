@@ -11310,7 +11310,7 @@ window.RASAIL_AIN_DATA = {
             },
             {
               "type": "quote",
-              "text": "«Dan engkau apabila meneliti kitabku ini nescaya mengetahui bahawa ia merupakan saripati umur dan pati zaman: mengandungi perbahasan-perbahasan penting, membantu tatkala turun bencana, dan menerangi persoalan-persoalan sukar yang gelap gelita — kerana sesungguhnya aku menumpukan di dalamnya kepada masalah-masalah terkunci lalu aku membukanya, masalah rumit lalu aku menapis menghaluskannya, huraian panjang lebar lalu aku meringkaskannya, dan mutiara nadir yang jarang ditemui bernas lalu aku mengemukakan nasnya.»"
+              "text": "«Dan engkau apabila meneliti bukuku ini nescaya mengetahui bahawa ia merupakan saripati umur dan pati zaman: mengandungi perbahasan-perbahasan penting, membantu tatkala turun bencana, dan menerangi persoalan-persoalan sukar yang gelap gelita — kerana sesungguhnya aku menumpukan di dalamnya kepada masalah-masalah terkunci lalu aku membukanya, masalah rumit lalu aku menapis menghaluskannya, huraian panjang lebar lalu aku meringkaskannya, dan mutiara nadir yang jarang ditemui bernas lalu aku mengemukakan nasnya.»"
             },
             {
               "type": "p",
@@ -11326,7 +11326,7 @@ window.RASAIL_AIN_DATA = {
             },
             {
               "type": "quote",
-              "text": "«... Maka aku tumpukan kepada kitab ini lalu aku memerah pati susunya, aku membuang buih lautan faedahnya, aku menghimpunkan di atasnya perbandingan-perbandingan daripada masalah serupa — kerana roh-roh itu ibarat tentera yang tersusun — aku menyuntingnya di keheningan malam bersaksikan bintang-bintang, aku menempuh kesukarannya dengan tekad tinggi yang mencampakkan bintang Suhail ke padang terbuka dalam kehinaan, lalu aku menyerlahkan daripada *al-Asybāh* bagaikan pengantin jelita yang tiada bandingannya sama ada yang disangka mahupun yang diketahui...» [291]"
+              "text": "«... Maka aku tumpukan kepada buku ini lalu aku memerah pati susunya, aku membuang buih lautan faedahnya, aku menghimpunkan di atasnya perbandingan-perbandingan daripada masalah serupa — kerana roh-roh itu ibarat tentera yang tersusun — aku menyuntingnya di keheningan malam bersaksikan bintang-bintang, aku menempuh kesukarannya dengan tekad tinggi yang mencampakkan bintang Suhail ke padang terbuka dalam kehinaan, lalu aku menyerlahkan daripada *al-Asybāh* bagaikan pengantin jelita yang tiada bandingannya sama ada yang disangka mahupun yang diketahui...» [291]"
             },
             {
               "type": "p",
@@ -11334,7 +11334,7 @@ window.RASAIL_AIN_DATA = {
             },
             {
               "type": "quote",
-              "text": "«Sesungguhnya kitab ini telah tampil mengandungi keajaiban yang menakjubkan, serta menyimpan pati segala akal budi — menjadi sebutan sepanjang zaman, tanda cahaya putih di dahi masa: kepada menaranya menuju orang yang keliru dalam syubhah, dengan jejaknya berlindung orang yang menempuh jalan berliku di lembah kesesatan, dengan bintang-bintangnya berpandukan orang yang meniti tebing kebinasaan, dan dengan rejamannya kecundang terhina orang yang tergelincir ke hujung gaung kesesatan...» [292]"
+              "text": "«Sesungguhnya buku ini telah tampil mengandungi keajaiban yang menakjubkan, serta menyimpan pati segala akal budi — menjadi sebutan sepanjang zaman, tanda cahaya putih di dahi masa: kepada menaranya menuju orang yang keliru dalam syubhah, dengan jejaknya berlindung orang yang menempuh jalan berliku di lembah kesesatan, dengan bintang-bintangnya berpandukan orang yang meniti tebing kebinasaan, dan dengan rejamannya kecundang terhina orang yang tergelincir ke hujung gaung kesesatan...» [292]"
             },
             {
               "type": "p",
