@@ -3864,3 +3864,76 @@
     .reader-article { border: none; box-shadow: none; padding: 0; }
   }
 }
+
+/* === FOOTER_UKIRAN_QR_TRANSPARENT_V1 === */
+:root {
+  --ft-ukir-frieze: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='54' viewBox='0 0 72 54'%3E %3Cpath d='M0 7 L12 2 L24 7 L36 2 L48 7 L60 2 L72 7 M0 47 L12 52 L24 47 L36 52 L48 47 L60 52 L72 47' fill='none' stroke='%2378350f' stroke-opacity='0.095' stroke-width='0.8'/%3E %3Cellipse cx='36' cy='16' rx='3.2' ry='7.8' transform='rotate(0 36 27)' fill='%234c1d95' fill-opacity='0.045' stroke='%234c1d95' stroke-opacity='0.13' stroke-width='0.85'/%3E%3Cellipse cx='36' cy='16' rx='3.2' ry='7.8' transform='rotate(45 36 27)' fill='%234c1d95' fill-opacity='0.045' stroke='%234c1d95' stroke-opacity='0.13' stroke-width='0.85'/%3E%3Cellipse cx='36' cy='16' rx='3.2' ry='7.8' transform='rotate(90 36 27)' fill='%234c1d95' fill-opacity='0.045' stroke='%234c1d95' stroke-opacity='0.13' stroke-width='0.85'/%3E%3Cellipse cx='36' cy='16' rx='3.2' ry='7.8' transform='rotate(135 36 27)' fill='%234c1d95' fill-opacity='0.045' stroke='%234c1d95' stroke-opacity='0.13' stroke-width='0.85'/%3E%3Cellipse cx='36' cy='16' rx='3.2' ry='7.8' transform='rotate(180 36 27)' fill='%234c1d95' fill-opacity='0.045' stroke='%234c1d95' stroke-opacity='0.13' stroke-width='0.85'/%3E%3Cellipse cx='36' cy='16' rx='3.2' ry='7.8' transform='rotate(225 36 27)' fill='%234c1d95' fill-opacity='0.045' stroke='%234c1d95' stroke-opacity='0.13' stroke-width='0.85'/%3E%3Cellipse cx='36' cy='16' rx='3.2' ry='7.8' transform='rotate(270 36 27)' fill='%234c1d95' fill-opacity='0.045' stroke='%234c1d95' stroke-opacity='0.13' stroke-width='0.85'/%3E%3Cellipse cx='36' cy='16' rx='3.2' ry='7.8' transform='rotate(315 36 27)' fill='%234c1d95' fill-opacity='0.045' stroke='%234c1d95' stroke-opacity='0.13' stroke-width='0.85'/%3E %3Ccircle cx='36' cy='27' r='3.8' fill='none' stroke='%23033d30' stroke-opacity='0.13' stroke-width='0.9'/%3E %3Ccircle cx='36' cy='27' r='1.6' fill='%23033d30' fill-opacity='0.13'/%3E %3C/svg%3E");
+  --ft-ukir-size: 72px 54px;
+  --ft-ukir-op: 0.92;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]):not([data-theme="sepia"]):not(:has(> head > meta[name="color-scheme"][content="light"])) {
+    --ft-ukir-frieze: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='54' viewBox='0 0 72 54'%3E %3Cpath d='M0 7 L12 2 L24 7 L36 2 L48 7 L60 2 L72 7 M0 47 L12 52 L24 47 L36 52 L48 47 L60 52 L72 47' fill='none' stroke='%23fef08a' stroke-opacity='0.15' stroke-width='0.8'/%3E %3Cellipse cx='36' cy='16' rx='3.2' ry='7.8' transform='rotate(0 36 27)' fill='%23d8b4fe' fill-opacity='0.045' stroke='%23d8b4fe' stroke-opacity='0.21' stroke-width='0.85'/%3E%3Cellipse cx='36' cy='16' rx='3.2' ry='7.8' transform='rotate(45 36 27)' fill='%23d8b4fe' fill-opacity='0.045' stroke='%23d8b4fe' stroke-opacity='0.21' stroke-width='0.85'/%3E%3Cellipse cx='36' cy='16' rx='3.2' ry='7.8' transform='rotate(90 36 27)' fill='%23d8b4fe' fill-opacity='0.045' stroke='%23d8b4fe' stroke-opacity='0.21' stroke-width='0.85'/%3E%3Cellipse cx='36' cy='16' rx='3.2' ry='7.8' transform='rotate(135 36 27)' fill='%23d8b4fe' fill-opacity='0.045' stroke='%23d8b4fe' stroke-opacity='0.21' stroke-width='0.85'/%3E%3Cellipse cx='36' cy='16' rx='3.2' ry='7.8' transform='rotate(180 36 27)' fill='%23d8b4fe' fill-opacity='0.045' stroke='%23d8b4fe' stroke-opacity='0.21' stroke-width='0.85'/%3E%3Cellipse cx='36' cy='16' rx='3.2' ry='7.8' transform='rotate(225 36 27)' fill='%23d8b4fe' fill-opacity='0.045' stroke='%23d8b4fe' stroke-opacity='0.21' stroke-width='0.85'/%3E%3Cellipse cx='36' cy='16' rx='3.2' ry='7.8' transform='rotate(270 36 27)' fill='%23d8b4fe' fill-opacity='0.045' stroke='%23d8b4fe' stroke-opacity='0.21' stroke-width='0.85'/%3E%3Cellipse cx='36' cy='16' rx='3.2' ry='7.8' transform='rotate(315 36 27)' fill='%23d8b4fe' fill-opacity='0.045' stroke='%23d8b4fe' stroke-opacity='0.21' stroke-width='0.85'/%3E %3Ccircle cx='36' cy='27' r='3.8' fill='none' stroke='%23c4b5fd' stroke-opacity='0.21' stroke-width='0.9'/%3E %3Ccircle cx='36' cy='27' r='1.6' fill='%23c4b5fd' fill-opacity='0.21'/%3E %3C/svg%3E");
+    --ft-ukir-op: 0.95;
+  }
+}
+:root:has(> head > meta[name="color-scheme"][content="dark"]),
+:root[data-theme="dark"],
+body[data-theme="dark"],
+html[data-theme="dark"],
+[data-theme="dark"] {
+  --ft-ukir-frieze: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='54' viewBox='0 0 72 54'%3E %3Cpath d='M0 7 L12 2 L24 7 L36 2 L48 7 L60 2 L72 7 M0 47 L12 52 L24 47 L36 52 L48 47 L60 52 L72 47' fill='none' stroke='%23fef08a' stroke-opacity='0.15' stroke-width='0.8'/%3E %3Cellipse cx='36' cy='16' rx='3.2' ry='7.8' transform='rotate(0 36 27)' fill='%23d8b4fe' fill-opacity='0.045' stroke='%23d8b4fe' stroke-opacity='0.21' stroke-width='0.85'/%3E%3Cellipse cx='36' cy='16' rx='3.2' ry='7.8' transform='rotate(45 36 27)' fill='%23d8b4fe' fill-opacity='0.045' stroke='%23d8b4fe' stroke-opacity='0.21' stroke-width='0.85'/%3E%3Cellipse cx='36' cy='16' rx='3.2' ry='7.8' transform='rotate(90 36 27)' fill='%23d8b4fe' fill-opacity='0.045' stroke='%23d8b4fe' stroke-opacity='0.21' stroke-width='0.85'/%3E%3Cellipse cx='36' cy='16' rx='3.2' ry='7.8' transform='rotate(135 36 27)' fill='%23d8b4fe' fill-opacity='0.045' stroke='%23d8b4fe' stroke-opacity='0.21' stroke-width='0.85'/%3E%3Cellipse cx='36' cy='16' rx='3.2' ry='7.8' transform='rotate(180 36 27)' fill='%23d8b4fe' fill-opacity='0.045' stroke='%23d8b4fe' stroke-opacity='0.21' stroke-width='0.85'/%3E%3Cellipse cx='36' cy='16' rx='3.2' ry='7.8' transform='rotate(225 36 27)' fill='%23d8b4fe' fill-opacity='0.045' stroke='%23d8b4fe' stroke-opacity='0.21' stroke-width='0.85'/%3E%3Cellipse cx='36' cy='16' rx='3.2' ry='7.8' transform='rotate(270 36 27)' fill='%23d8b4fe' fill-opacity='0.045' stroke='%23d8b4fe' stroke-opacity='0.21' stroke-width='0.85'/%3E%3Cellipse cx='36' cy='16' rx='3.2' ry='7.8' transform='rotate(315 36 27)' fill='%23d8b4fe' fill-opacity='0.045' stroke='%23d8b4fe' stroke-opacity='0.21' stroke-width='0.85'/%3E %3Ccircle cx='36' cy='27' r='3.8' fill='none' stroke='%23c4b5fd' stroke-opacity='0.21' stroke-width='0.9'/%3E %3Ccircle cx='36' cy='27' r='1.6' fill='%23c4b5fd' fill-opacity='0.21'/%3E %3C/svg%3E");
+  --ft-ukir-op: 0.95;
+}
+.app-footer {
+  position: relative;
+  isolation: isolate;
+}
+.app-footer::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+  pointer-events: none;
+  background-image: var(--ft-ukir-frieze);
+  background-repeat: repeat;
+  background-size: var(--ft-ukir-size);
+  background-position: center center;
+  opacity: var(--ft-ukir-op);
+  -webkit-mask-image: radial-gradient(ellipse at center, rgba(0, 0, 0, 0.72) 0%, rgba(0, 0, 0, 0.96) 78%);
+  mask-image: radial-gradient(ellipse at center, rgba(0, 0, 0, 0.72) 0%, rgba(0, 0, 0, 0.96) 78%);
+}
+.app-footer::after {
+  content: '';
+  position: absolute;
+  inset-inline: 0;
+  top: 0;
+  height: 1.5px;
+  pointer-events: none;
+  z-index: 1;
+  background: linear-gradient(90deg, rgba(216,180,254,0.14), rgba(254,240,138,0.56), rgba(216,180,254,0.14));
+  opacity: 0.85;
+}
+@media print {
+  .app-footer::before,
+  .app-footer::after {
+    display: none !important;
+  }
+}
+.pwa-infaq-card {
+  background: transparent !important;
+  background-color: transparent !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+html[data-theme="light"] .pwa-infaq-card,
+html[data-theme="sepia"] .pwa-infaq-card,
+body[data-theme="light"] .pwa-infaq-card,
+body[data-theme="sepia"] .pwa-infaq-card,
+[data-theme="dark"] .pwa-infaq-card,
+body.dark .pwa-infaq-card {
+  background: transparent !important;
+  background-color: transparent !important;
+}
+/* === END_FOOTER_UKIRAN_QR_TRANSPARENT_V1 === */
