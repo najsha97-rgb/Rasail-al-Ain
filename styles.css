@@ -116,9 +116,9 @@
     --primary-soft-dark: #3d2a67;
 
     --gold-light: #4a1c04;
-    --gold-dark: #fef08a;
+    --gold-dark: #f2cf78;
     --gold-bright-light: #78350f;
-    --gold-bright-dark: #fde047;
+    --gold-bright-dark: #eab354;
     --gold-pill-light: #f5cd82;
     --gold-pill-dark: #d8a247;
     --gold-soft-light: #fdf6e6;
@@ -346,18 +346,18 @@
   }
   :root[data-theme="dark"] body::before {
     background-image:
-      linear-gradient(155deg, rgba(48, 33, 88, 0.61) 0%, rgba(44, 31, 77, 0.47) 54%, rgba(53, 36, 85, 0.33) 100%),
+      linear-gradient(155deg, rgba(44, 29, 78, 0.42) 0%, rgba(38, 26, 68, 0.28) 54%, rgba(48, 32, 80, 0.16) 100%),
       url('./images/hero-bg-dark.jpg');
-    opacity: 0.78;
-    filter: saturate(0.95) brightness(0.96);
+    opacity: 0.80;
+    filter: saturate(0.98) brightness(0.98);
   }
   @media (prefers-color-scheme: dark) {
     :root:not([data-theme="light"]):not([data-theme="sepia"]) body::before {
       background-image:
-        linear-gradient(155deg, rgba(35, 24, 65, 0.67) 0%, rgba(31, 22, 55, 0.53) 54%, rgba(39, 27, 63, 0.39) 100%),
+        linear-gradient(155deg, rgba(35, 24, 65, 0.48) 0%, rgba(31, 22, 55, 0.34) 54%, rgba(39, 27, 63, 0.20) 100%),
         url('./images/hero-bg-dark.jpg');
-      opacity: 0.78;
-      filter: saturate(0.95) brightness(0.96);
+      opacity: 0.80;
+      filter: saturate(0.98) brightness(0.98);
     }
   }
 
@@ -1000,7 +1000,7 @@
   .hero-photo-bg {
     position: absolute;
     inset: -2%;
-    background: url('./images/hero-bg.jpg') center top / cover no-repeat;
+    background: url('./images/hero-bg.jpg') center 42% / cover no-repeat;
     opacity: 0.94;
     mask-image: none;
     pointer-events: none;
@@ -1012,27 +1012,29 @@
     inset: 0;
     background: linear-gradient(
       90deg,
-      color-mix(in srgb, var(--surface) 18%, transparent) 0%,
-      color-mix(in srgb, var(--surface) 56%, transparent) 24%,
-      color-mix(in srgb, var(--surface) 52%, transparent) 48%,
-      color-mix(in srgb, var(--surface) 12%, transparent) 66%,
-      transparent 78%
+      color-mix(in srgb, var(--surface) 24%, transparent) 0%,
+      color-mix(in srgb, var(--surface) 62%, transparent) 24%,
+      color-mix(in srgb, var(--surface) 56%, transparent) 48%,
+      color-mix(in srgb, var(--surface) 14%, transparent) 68%,
+      transparent 80%
     );
     pointer-events: none;
   }
   :root[data-theme="dark"] .hero-photo-bg {
     background-image:
-      linear-gradient(125deg, rgba(49, 33, 88, 0.65) 0%, rgba(45, 32, 79, 0.45) 52%, rgba(53, 35, 86, 0.23) 100%),
+      linear-gradient(125deg, rgba(38, 25, 68, 0.46) 0%, rgba(35, 24, 62, 0.28) 52%, rgba(42, 28, 72, 0.10) 100%),
       url('./images/hero-bg-dark.jpg');
-    opacity: 0.94;
+    background-position: center 42%;
+    opacity: 0.96;
     filter: none;
   }
   @media (prefers-color-scheme: dark) {
     :root:not([data-theme="light"]):not([data-theme="sepia"]) .hero-photo-bg {
       background-image:
-        linear-gradient(125deg, rgba(37, 24, 65, 0.71) 0%, rgba(32, 23, 57, 0.51) 52%, rgba(39, 26, 64, 0.29) 100%),
+        linear-gradient(125deg, rgba(32, 21, 58, 0.52) 0%, rgba(28, 20, 50, 0.34) 52%, rgba(36, 24, 62, 0.14) 100%),
         url('./images/hero-bg-dark.jpg');
-      opacity: 0.94;
+      background-position: center 42%;
+      opacity: 0.96;
       filter: none;
     }
   }

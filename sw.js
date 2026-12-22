@@ -1,9 +1,9 @@
-const CACHE_NAME = 'rasail-al-ain-v29-calm1-infaqmodal';
+const CACHE_NAME = 'rasail-al-ain-v30-plum-masjid';
 const CORE_ASSETS = [
   './images/qr-infaq-duitnow.jpg',
   './',
   './index.html',
-  './styles.css?v=29_calm1',
+  './styles.css?v=30_plum_masjid',
   './app.js',
   './data.js',
   './manifest.json',
