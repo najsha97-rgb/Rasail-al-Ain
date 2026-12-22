@@ -4011,3 +4011,151 @@ body[data-theme="sepia"] .app-footer .pwa-infaq-thanks,
   }
 }
 /* === END_FOOTER_SPLIT_TRANSPARENT_QR_V1 === */
+
+/* === TWO_TONE_MAIN_SIDEBAR_CALM_V4 (Muted Plum-Slate + Deep Mineral Teal) === */
+:root {
+  --bg-light: #f6f3f7;
+  --bg-dark: #181421;
+  --surface-light: #fffdfd;
+  --surface-dark: #292036;
+  --surface-alt-light: #e2edea;
+  --surface-alt-dark: #173036;
+  --surface-elevated-light: #fbf8fc;
+  --surface-elevated-dark: #322742;
+  --primary-light: #6d28d9;
+  --primary-dark: #c4b5fd;
+  --primary-soft-light: #efeafc;
+  --primary-soft-dark: #36294a;
+  --btn-active-bg-light: #6d28d9;
+  --btn-active-bg-dark: #5b21b6;
+  --btn-active-border-light: #6d28d9;
+  --btn-active-border-dark: #c4b5fd;
+  --btn-active-text-light: #ffffff;
+  --btn-active-text-dark: #ffffff;
+}
+
+/* Light Theme */
+:root:not([data-theme="dark"]):not([data-theme="sepia"]) .topbar,
+:root[data-theme="light"] .topbar,
+[data-theme="light"] .topbar {
+  background: linear-gradient(90deg, rgba(248, 245, 251, 0.95) 0%, rgba(235, 244, 242, 0.95) 100%);
+  border-bottom-color: rgba(109, 40, 217, 0.16);
+}
+:root:not([data-theme="dark"]):not([data-theme="sepia"]) .reader-article,
+:root[data-theme="light"] .reader-article,
+[data-theme="light"] .reader-article {
+  background: linear-gradient(160deg, rgba(255, 253, 254, 0.97) 0%, rgba(249, 246, 252, 0.96) 100%);
+  border-color: rgba(109, 40, 217, 0.16);
+}
+:root:not([data-theme="dark"]):not([data-theme="sepia"]) #readerSidebar,
+:root:not([data-theme="dark"]):not([data-theme="sepia"]) .reader-sidebar,
+:root[data-theme="light"] #readerSidebar,
+[data-theme="light"] #readerSidebar,
+:root[data-theme="light"] .reader-sidebar,
+[data-theme="light"] .reader-sidebar {
+  background: linear-gradient(180deg, rgba(220, 236, 234, 0.97) 0%, rgba(208, 229, 226, 0.98) 100%);
+  border-color: rgba(13, 148, 136, 0.22);
+  color: #0f2f30;
+}
+:root:not([data-theme="dark"]):not([data-theme="sepia"]) #readerSidebar .sidebar-search,
+:root[data-theme="light"] #readerSidebar .sidebar-search,
+[data-theme="light"] #readerSidebar .sidebar-search {
+  background: rgba(255, 255, 255, 0.94);
+  border-color: rgba(13, 148, 136, 0.22);
+  color: #0f2f30;
+}
+
+/* Sepia Theme */
+:root[data-theme="sepia"] .reader-article,
+[data-theme="sepia"] .reader-article {
+  background: linear-gradient(160deg, rgba(253, 249, 239, 0.97) 0%, rgba(248, 241, 224, 0.96) 100%);
+  border-color: rgba(161, 118, 52, 0.28);
+}
+:root[data-theme="sepia"] #readerSidebar,
+[data-theme="sepia"] #readerSidebar,
+:root[data-theme="sepia"] .reader-sidebar,
+[data-theme="sepia"] .reader-sidebar {
+  background: linear-gradient(180deg, rgba(230, 222, 206, 0.97) 0%, rgba(220, 211, 193, 0.98) 100%);
+  border-color: rgba(140, 96, 56, 0.28);
+  color: #2e2418;
+}
+:root[data-theme="sepia"] #readerSidebar .sidebar-search,
+[data-theme="sepia"] #readerSidebar .sidebar-search {
+  background: rgba(252, 247, 234, 0.92);
+  border-color: rgba(140, 96, 56, 0.28);
+}
+
+/* Dark Theme (Eye-Friendly Calm Matte Two-Tone) */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]):not([data-theme="sepia"]) .topbar {
+    background: linear-gradient(90deg, rgba(35, 27, 46, 0.94) 0%, rgba(20, 41, 46, 0.94) 100%);
+    border-bottom-color: rgba(182, 162, 220, 0.22);
+  }
+  :root:not([data-theme="light"]):not([data-theme="sepia"]) .reader-article {
+    background: linear-gradient(160deg, rgba(41, 32, 54, 0.94) 0%, rgba(32, 25, 43, 0.96) 100%);
+    border-color: rgba(182, 162, 220, 0.22);
+  }
+  :root:not([data-theme="light"]):not([data-theme="sepia"]) #readerSidebar,
+  :root:not([data-theme="light"]):not([data-theme="sepia"]) .reader-sidebar {
+    background: linear-gradient(180deg, rgba(23, 48, 54, 0.96) 0%, rgba(17, 37, 42, 0.98) 100%);
+    border-color: rgba(116, 196, 196, 0.22);
+    color: #edf5f5;
+  }
+  :root:not([data-theme="light"]):not([data-theme="sepia"]) #readerSidebar .sidebar-search {
+    background: rgba(12, 28, 32, 0.84);
+    border-color: rgba(116, 196, 196, 0.22);
+    color: #f3f6f8;
+  }
+  :root:not([data-theme="light"]):not([data-theme="sepia"]) #readerSidebar .sidebar-chap-btn {
+    background: rgba(32, 64, 71, 0.78);
+    border-color: rgba(116, 196, 196, 0.22);
+    color: #d9f0ef;
+  }
+  :root:not([data-theme="light"]):not([data-theme="sepia"]) #readerSidebar .sidebar-sub-btn {
+    color: #edf5f5;
+  }
+  :root:not([data-theme="light"]):not([data-theme="sepia"]) #readerSidebar .sidebar-sub-btn:hover {
+    background: rgba(116, 196, 196, 0.14);
+    color: #f8fafc;
+  }
+}
+:root[data-theme="dark"] .topbar,
+[data-theme="dark"] .topbar {
+  background: linear-gradient(90deg, rgba(35, 27, 46, 0.94) 0%, rgba(20, 41, 46, 0.94) 100%);
+  border-bottom-color: rgba(182, 162, 220, 0.22);
+}
+:root[data-theme="dark"] .reader-article,
+[data-theme="dark"] .reader-article {
+  background: linear-gradient(160deg, rgba(41, 32, 54, 0.94) 0%, rgba(32, 25, 43, 0.96) 100%);
+  border-color: rgba(182, 162, 220, 0.22);
+}
+:root[data-theme="dark"] #readerSidebar,
+[data-theme="dark"] #readerSidebar,
+:root[data-theme="dark"] .reader-sidebar,
+[data-theme="dark"] .reader-sidebar {
+  background: linear-gradient(180deg, rgba(23, 48, 54, 0.96) 0%, rgba(17, 37, 42, 0.98) 100%);
+  border-color: rgba(116, 196, 196, 0.22);
+  color: #edf5f5;
+}
+:root[data-theme="dark"] #readerSidebar .sidebar-search,
+[data-theme="dark"] #readerSidebar .sidebar-search {
+  background: rgba(12, 28, 32, 0.84);
+  border-color: rgba(116, 196, 196, 0.22);
+  color: #f3f6f8;
+}
+:root[data-theme="dark"] #readerSidebar .sidebar-chap-btn,
+[data-theme="dark"] #readerSidebar .sidebar-chap-btn {
+  background: rgba(32, 64, 71, 0.78);
+  border-color: rgba(116, 196, 196, 0.22);
+  color: #d9f0ef;
+}
+:root[data-theme="dark"] #readerSidebar .sidebar-sub-btn,
+[data-theme="dark"] #readerSidebar .sidebar-sub-btn {
+  color: #edf5f5;
+}
+:root[data-theme="dark"] #readerSidebar .sidebar-sub-btn:hover,
+[data-theme="dark"] #readerSidebar .sidebar-sub-btn:hover {
+  background: rgba(116, 196, 196, 0.14);
+  color: #f8fafc;
+}
+/* === END_TWO_TONE_MAIN_SIDEBAR_CALM_V4 === */

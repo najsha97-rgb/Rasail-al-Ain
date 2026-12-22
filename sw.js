@@ -1,9 +1,9 @@
-const CACHE_NAME = 'rasail-al-ain-v26-quiz5jenis-drawer-r2-pbi-buku-infaq-v2-softdark2-sb1-tb6';
+const CACHE_NAME = 'rasail-al-ain-v29-calm1';
 const CORE_ASSETS = [
   './images/qr-infaq-duitnow.jpg',
   './',
   './index.html',
-  './styles.css',
+  './styles.css?v=29_calm1',
   './app.js',
   './data.js',
   './manifest.json',
